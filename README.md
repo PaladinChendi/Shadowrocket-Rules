@@ -1,0 +1,2 @@
+# Shadowrocket-Rules
+针对AI应用特别优化的Shadowrocket规则集，防止DNS泄露，非中国AI应用强制走美国节点
